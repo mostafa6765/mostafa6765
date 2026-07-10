@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?lines=code+artist+%2C+devops;software+engineer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Curious+Mind.+Builder+at+Heart.)](https://git.io/typing-svg)
 
 software engineer, devops.
 
