@@ -3,7 +3,7 @@
 software engineer, devops.
 
 
-I am a software engineer with over 8 years of experience in the industry. I write code for companies and people. Beyond my day job, I have a small organization called code4mk.org, it's main goal is to make coding fun and easy.
+I am a software engineer with over 9 years of experience in the industry. I write code for companies and people. Beyond my day job, I have a small organization called code4mk.org, it's main goal is to make coding fun and easy.
 
 Skills:
 - Software architect.
